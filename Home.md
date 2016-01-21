@@ -7,6 +7,6 @@ When you're ready start developing following instructions in [start develpment] 
 
 If you are a contributor, please, read [instructions for contribution].
 
-   [start develpment]: <https://github.com/jarrodek/ChromeRestClient/wiki/start-dev.md>
+   [start develpment]: <https://github.com/jarrodek/ChromeRestClient/wiki/start-dev>
    [Design guidelines]: <https://github.com/jarrodek/ChromeRestClient/wiki/design>
-   [instructions for contribution]: <https://github.com/jarrodek/ChromeRestClient/wiki/CONTRIBUTING.md>
+   [instructions for contribution]: <https://github.com/jarrodek/ChromeRestClient/wiki/CONTRIBUTING>
