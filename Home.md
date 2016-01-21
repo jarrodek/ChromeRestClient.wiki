@@ -5,5 +5,8 @@ Start with [Design guidelines]. If you want to make a pull request if have to fo
 
 When you're ready start developing following instructions in [start develpment] section.
 
-   [Design guidelines]: <./design.md>
-   [start develpment]: <./start-dev.md>
+If you are a contributor, please, read [instructions for contribution].
+
+   [start develpment]: <https://github.com/jarrodek/ChromeRestClient/wiki/start-dev.md>
+   [Design guidelines]: <https://github.com/jarrodek/ChromeRestClient/wiki/design>
+   [instructions for contribution]: <https://github.com/jarrodek/ChromeRestClient/wiki/CONTRIBUTING.md>

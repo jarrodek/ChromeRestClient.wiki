@@ -21,7 +21,7 @@ This is a regular JavaScript application. It doesn't need any special treatment 
 
 There is however a special way how I work with the repo. There are two main branches: `master` and `develop`. While `master` is a mirror of the working app on Chrome Web Store, the `develop` branch is a place where I keep new developed features. This branch do not contain working copy of new features. I use "feature" branches for that and after I finish developing new feature I just merge feature branch with develop.
 So in the end, when you'd like to merge your code with main repository the requests will be accepted only to develop and feature branches.
-Learn more on git strategy in this [great blog post](http://nvie.com/posts/a-successful-git-branching-model/). 
+Learn more on git strategy in this [great blog post](http://nvie.com/posts/a-successful-git-branching-model/).
 
 ### Testing
 Testing your code may actually help you save some of your development time. Even if creating tests itself takes time.
@@ -35,7 +35,7 @@ Before sending the code fill up `changelog.md` file inside the elements folder. 
 
 Then good idea is to test your code. See paragraph above. It will save all of us a lot of trouble.
 
-After you sure everything is ready push changes to your fork. If you want your code to be merged with main repository do [pull request]. Remember to select `develop` branch for pull requests. Pull requests made to `master` branch will be rejected automatically. See "developing" paragraph for the reason why.
+After you sure everything is ready push changes to your fork. If you want your code to be merged with main repository do a [pull request]. Remember to select `develop` branch for pull requests. Pull requests made to `master` branch will be rejected automatically. See "developing" paragraph for the reason why.
 
 [Web Component Tester]: <https://github.com/Polymer/web-component-tester>
 [pull request]: <https://help.github.com/articles/using-pull-requests/#initiating-the-pull-request>
